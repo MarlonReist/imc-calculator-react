@@ -1,16 +1,45 @@
-# React + Vite
+# Calculadora de IMC com React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido com React com o objetivo de praticar conceitos fundamentais do framework, como componentização, uso de estado, eventos de formulário e renderização condicional.
 
-Currently, two official plugins are available:
+A aplicação permite ao usuário informar peso e altura para calcular o IMC e exibir o resultado de forma dinâmica, junto com a classificação correspondente.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Objetivo do projeto
 
-## React Compiler
+Este projeto foi criado para reforçar a prática no desenvolvimento de interfaces com React, saindo do JavaScript puro para uma estrutura baseada em componentes, deixando o código mais organizado, reutilizável e fácil de manter.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades
 
-## Expanding the ESLint configuration
+- Inserção de peso e altura
+- Cálculo automático do IMC
+- Exibição do resultado na tela
+- Classificação do índice calculado
+- Limpeza dos campos para novo cálculo
+- Interface interativa com atualização dinâmica
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologias utilizadas
+
+- React
+- JavaScript
+- HTML
+- CSS
+
+## Aprendizados
+
+Durante o desenvolvimento deste projeto, foram praticados conceitos importantes do React, como:
+
+- criação e reutilização de componentes
+- manipulação de eventos
+- uso de estado
+- renderização condicional
+## Preview
+
+<img width="551" height="531" alt="image" src="https://github.com/user-attachments/assets/9ccb7f63-6509-4156-b53d-24ca38f2d99e" />
+<img width="551" height="531" alt="image" src="https://github.com/user-attachments/assets/3ff2f7d2-02c7-4542-a5fe-711e29f32c86" />
+
+
+## Como executar o projeto
+
+```bash
+npm install
+npm run dev
